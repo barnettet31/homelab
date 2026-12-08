@@ -1,0 +1,18 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: root
+  namespace: argocd
+spec:
+  project: default
+  destination:
+    namespace: argocd
+    server: https://kubernetes.default.svc
+  source:
+    path: apps
+    repoURL: https://github.com/barnettet31/homelab.git
+    targetRevision: main
+  syncPolicy:
+    automated: 
+      prune: true
+      selfHeal: true
