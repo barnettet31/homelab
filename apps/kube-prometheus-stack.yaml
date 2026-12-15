@@ -43,6 +43,10 @@ spec:
                       storage: 10Gi
 
         grafana:
+          persistence:
+            enabled: true
+            storageClassName: local-path
+            size: 1Gi
           nodeSelector:
             kubernetes.io/arch: amd64
           admin:
