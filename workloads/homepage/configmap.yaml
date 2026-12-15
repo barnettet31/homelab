@@ -36,6 +36,10 @@ data:
             href: https://grafana.barnettehousehold.com
             description: Metrics and dashboards
             icon: grafana.png
+        - ntfy:
+            href: https://ntfy.barnettehousehold.com
+            description: Push notifications
+            icon: ntfy.png
     - Tools:
         - IT-Tools:
             href: https://tools.barnettehousehold.com
