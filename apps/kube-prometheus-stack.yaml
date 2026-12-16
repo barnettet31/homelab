@@ -21,7 +21,10 @@ spec:
           enabled: false
         kubeEtcd:
           enabled: false
-
+        defaultRules:
+          disabled:
+            KubeMemoryOvercommit: true
+            KubeCPUOvercommit: true
         prometheus:
           prometheusSpec:
             retention: 7d
